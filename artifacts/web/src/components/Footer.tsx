@@ -103,6 +103,12 @@ export default function Footer() {
             >
               Cookie Settings
             </button>
+            <Link
+              href="/admin/login"
+              className="text-white/20 text-xs hover:text-white/40 transition-colors"
+            >
+              Admin
+            </Link>
             <p className="text-white/40 text-sm">
               Built for ambitious marketers.
             </p>

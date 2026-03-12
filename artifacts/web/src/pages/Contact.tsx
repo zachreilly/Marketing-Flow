@@ -1,5 +1,7 @@
 import { useState } from "react";
 
+const API_BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
+
 const contactDetails = [
   {
     icon: (
@@ -55,10 +57,32 @@ const faqs = [
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", company: "", service: "", message: "" });
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setError("");
+
+    try {
+      const res = await fetch(`${API_BASE}api/contact`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+
+      if (!res.ok) {
+        throw new Error("Failed to send message");
+      }
+
+      setSubmitted(true);
+      setForm({ name: "", email: "", company: "", service: "", message: "" });
+    } catch {
+      setError("Something went wrong. Please try again or email us directly.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -67,7 +91,6 @@ export default function Contact() {
 
   return (
     <>
-      {/* Hero */}
       <section className="relative pt-32 pb-20 overflow-hidden grid-bg">
         <div className="radial-glow absolute inset-0 pointer-events-none" />
         <div className="max-w-7xl mx-auto px-6 lg:px-8 text-center relative">
@@ -84,11 +107,9 @@ export default function Contact() {
         </div>
       </section>
 
-      {/* Contact Form + Details */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-12">
-            {/* Form */}
             <div className="lg:col-span-3">
               <div className="rounded-2xl border border-white/8 bg-white/3 p-8">
                 {submitted ? (
@@ -115,6 +136,11 @@ export default function Contact() {
                       <h2 className="text-white font-bold text-2xl mb-1">Send us a message</h2>
                       <p className="text-white/50 text-sm mb-6">We'll get back to you within 1 business day.</p>
                     </div>
+                    {error && (
+                      <div className="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-sm">
+                        {error}
+                      </div>
+                    )}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-white/70 text-sm font-medium mb-1.5">Full Name *</label>
@@ -186,9 +212,10 @@ export default function Contact() {
                     </div>
                     <button
                       type="submit"
-                      className="w-full py-3 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold hover:opacity-90 transition-all shadow-lg shadow-blue-500/20 hover:-translate-y-0.5"
+                      disabled={submitting}
+                      className="w-full py-3 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold hover:opacity-90 transition-all shadow-lg shadow-blue-500/20 hover:-translate-y-0.5 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
                     >
-                      Send Message
+                      {submitting ? "Sending..." : "Send Message"}
                     </button>
                     <p className="text-white/35 text-xs text-center">
                       By submitting this form, you agree to our Privacy Policy.
@@ -198,7 +225,6 @@ export default function Contact() {
               </div>
             </div>
 
-            {/* Sidebar */}
             <div className="lg:col-span-2 space-y-6">
               <div className="rounded-2xl border border-white/8 bg-white/3 p-6">
                 <h3 className="text-white font-semibold text-lg mb-4">Contact Information</h3>
