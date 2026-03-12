@@ -8,8 +8,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Email",
-    value: "hello@autopilotsystems.ai",
-    href: "mailto:hello@autopilotsystems.ai",
+    value: "Autopilotsystems@outlook.com",
+    href: "mailto:Autopilotsystems@outlook.com",
   },
   {
     icon: (
@@ -28,8 +28,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Phone",
-    value: "+1 (555) 000-0000",
-    href: "tel:+15550000000",
+    value: "07723 557583",
+    href: "tel:07723557583",
   },
 ];
 
