@@ -58,6 +58,7 @@ export default function AdminDashboard() {
   const fetchData = useCallback(async () => {
     const token = getToken();
     if (!token) {
+      setLoading(false);
       setLocation("/admin/login");
       return;
     }
