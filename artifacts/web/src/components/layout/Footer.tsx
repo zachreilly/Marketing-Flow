@@ -14,7 +14,7 @@ export function Footer() {
                 <Rocket className="w-4 h-4 text-white" />
               </div>
               <span className="font-display font-bold text-xl tracking-tight text-white">
-                Autopilot<span className="text-primary">Systems</span>
+                Autopilot<span className="text-primary">Growth</span>
               </span>
             </Link>
             <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
@@ -67,7 +67,7 @@ export function Footer() {
 
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
-            © {new Date().getFullYear()} Autopilot Systems. All rights reserved.
+            © {new Date().getFullYear()} Autopilot Growth. All rights reserved.
           </p>
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
             Crafted with precision

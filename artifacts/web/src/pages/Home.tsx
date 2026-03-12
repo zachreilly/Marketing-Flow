@@ -88,7 +88,7 @@ export default function Home() {
             </h1>
 
             <p className="text-lg md:text-xl text-white/60 leading-relaxed mb-10 max-w-2xl">
-              Autopilot Systems uses intelligent AI to run your ads, emails, and social campaigns automatically — so you can focus on building your business, not managing campaigns.
+              Autopilot Growth uses intelligent AI to run your ads, emails, and social campaigns automatically — so you can focus on building your business, not managing campaigns.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -148,7 +148,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-medium mb-4">
-              Why Autopilot Systems
+              Why Autopilot Growth
             </div>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
               Everything you need to{" "}
@@ -216,7 +216,7 @@ export default function Home() {
                 Ready to grow on autopilot?
               </h2>
               <p className="text-white/55 text-lg mb-10 max-w-xl mx-auto">
-                Join hundreds of businesses already using Autopilot Systems to drive more revenue with less effort.
+                Join hundreds of businesses already using Autopilot Growth to drive more revenue with less effort.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link

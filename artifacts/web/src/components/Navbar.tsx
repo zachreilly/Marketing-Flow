@@ -35,10 +35,10 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 lg:h-20">
           <Link href="/" className="flex items-center gap-2.5 group">
             <div className="w-9 h-9 flex items-center justify-center">
-              <img src="/logo.png" alt="Autopilot Systems Logo" className="w-full h-full object-contain" />
+              <img src="/logo.png" alt="Autopilot Growth Logo" className="w-full h-full object-contain" />
             </div>
             <span className="text-white font-bold text-lg tracking-tight group-hover:text-blue-400 transition-colors">
-              Autopilot <span className="gradient-text">Systems</span>
+              Autopilot <span className="gradient-text">Growth</span>
             </span>
           </Link>
 

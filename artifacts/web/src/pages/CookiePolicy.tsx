@@ -31,7 +31,7 @@ export default function CookiePolicy() {
             <div>
               <h2 className="text-xl font-bold text-white mb-4">2. How we use cookies</h2>
               <p className="text-white/60 text-sm leading-relaxed mb-4">
-                We use cookies on the Autopilot Systems website for the following purposes:
+                We use cookies on the Autopilot Growth website for the following purposes:
               </p>
 
               <div className="space-y-4">

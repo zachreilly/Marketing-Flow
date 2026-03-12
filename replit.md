@@ -2,7 +2,7 @@
 
 ## Overview
 
-pnpm workspace monorepo using TypeScript. Contains the Autopilot Systems marketing agency website.
+pnpm workspace monorepo using TypeScript. Contains the Autopilot Growth marketing agency website.
 
 ## Stack
 
@@ -21,7 +21,7 @@ pnpm workspace monorepo using TypeScript. Contains the Autopilot Systems marketi
 ```text
 artifacts-monorepo/
 ├── artifacts/              # Deployable applications
-│   ├── web/                # Autopilot Systems marketing website (React + Vite)
+│   ├── web/                # Autopilot Growth marketing website (React + Vite)
 │   └── api-server/         # Express API server
 ├── lib/                    # Shared libraries
 │   ├── api-spec/           # OpenAPI spec + Orval codegen config
@@ -37,7 +37,7 @@ artifacts-monorepo/
 
 ## Artifacts
 
-### `artifacts/web` — Autopilot Systems Website
+### `artifacts/web` — Autopilot Growth Website
 
 Multi-page marketing agency website. Frontend-only React + Vite SPA.
 

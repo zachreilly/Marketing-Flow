@@ -50,10 +50,10 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-2.5 mb-4">
               <div className="w-8 h-8 flex items-center justify-center">
-                <img src="/logo.png" alt="Autopilot Systems Logo" className="w-full h-full object-contain" />
+                <img src="/logo.png" alt="Autopilot Growth Logo" className="w-full h-full object-contain" />
               </div>
               <span className="text-white font-bold text-lg">
-                Autopilot <span className="gradient-text">Systems</span>
+                Autopilot <span className="gradient-text">Growth</span>
               </span>
             </Link>
             <p className="text-white/50 text-sm leading-relaxed mb-6 max-w-xs">
@@ -94,7 +94,7 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-white/8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-white/40 text-sm">
-            © {new Date().getFullYear()} Autopilot Systems. All rights reserved.
+            © {new Date().getFullYear()} Autopilot Growth. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <button

@@ -39,8 +39,8 @@ const faqs = [
     a: "Most clients are live within 48 hours of signing up. Our onboarding team handles the integrations and setup.",
   },
   {
-    q: "Do I need technical knowledge to use Autopilot Systems?",
-    a: "Not at all. Our platform is designed to be used by marketers, not engineers. If you can run a Facebook ad, you can use Autopilot Systems.",
+    q: "Do I need technical knowledge to use Autopilot Growth?",
+    a: "Not at all. Our platform is designed to be used by marketers, not engineers. If you can run a Facebook ad, you can use Autopilot Growth.",
   },
   {
     q: "What's included in the free trial?",
@@ -79,7 +79,7 @@ export default function Contact() {
             <span className="gradient-text">together</span>
           </h1>
           <p className="text-white/55 text-lg max-w-xl mx-auto">
-            Tell us about your goals and we'll show you exactly how Autopilot Systems can help you achieve them faster.
+            Tell us about your goals and we'll show you exactly how Autopilot Growth can help you achieve them faster.
           </p>
         </div>
       </section>
@@ -226,8 +226,8 @@ export default function Contact() {
                   <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                   <span className="text-white text-sm font-semibold">Average response time</span>
                 </div>
-                <div className="text-4xl font-bold gradient-text mb-1">Under 4 hrs</div>
-                <p className="text-white/45 text-sm">During business hours, Mon–Fri</p>
+                <div className="text-4xl font-bold gradient-text mb-1">Instant</div>
+                <p className="text-white/45 text-sm">7 days a week, Mon–Sun</p>
               </div>
 
               <div className="rounded-2xl border border-white/8 bg-white/3 p-6">

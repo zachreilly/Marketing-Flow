@@ -24,7 +24,7 @@ export default function PrivacyPolicy() {
             <div>
               <h2 className="text-xl font-bold text-white mb-4">1. Who we are</h2>
               <p className="text-white/60 text-sm leading-relaxed">
-                Autopilot Systems ("we", "us", "our") is a marketing automation agency based in the United Kingdom. We provide lead generation, reputation management, review generation, and related digital marketing services. If you have any questions about this policy, you can contact us at{" "}
+                Autopilot Growth ("we", "us", "our") is a marketing automation agency based in the United Kingdom. We provide lead generation, reputation management, review generation, and related digital marketing services. If you have any questions about this policy, you can contact us at{" "}
                 <a href="mailto:Autopilotsystems@outlook.com" className="text-blue-400 hover:text-blue-300 transition-colors">
                   Autopilotsystems@outlook.com
                 </a>

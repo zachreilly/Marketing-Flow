@@ -55,7 +55,7 @@ export default function About() {
               <span className="gradient-text">powered by AI</span>
             </h1>
             <p className="text-white/60 text-lg leading-relaxed">
-              We started Autopilot Systems because we were tired of watching great businesses lose to competitors who simply outspent them. We knew there had to be a smarter way — and we built it.
+              We started Autopilot Growth because we were tired of watching great businesses lose to competitors who simply outspent them. We knew there had to be a smarter way — and we built it.
             </p>
           </div>
         </div>
@@ -73,7 +73,7 @@ export default function About() {
                 Levelling the playing field for every business
               </h2>
               <p className="text-white/55 leading-relaxed mb-5">
-                Enterprise marketing teams have always had an advantage — dedicated specialists, bigger budgets, and sophisticated tools. We built Autopilot Systems to give every business, regardless of size, access to that same level of marketing power.
+                Enterprise marketing teams have always had an advantage — dedicated specialists, bigger budgets, and sophisticated tools. We built Autopilot Growth to give every business, regardless of size, access to that same level of marketing power.
               </p>
               <p className="text-white/55 leading-relaxed">
                 Our systems work around the clock to grow your online presence, generate reviews, attract new leads, and build your reputation — so you can focus on what you do best: running your business.

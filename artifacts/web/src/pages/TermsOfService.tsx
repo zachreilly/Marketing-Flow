@@ -22,14 +22,14 @@ export default function TermsOfService() {
             <div>
               <h2 className="text-xl font-bold text-white mb-4">1. Introduction</h2>
               <p className="text-white/60 text-sm leading-relaxed">
-                These Terms of Service ("Terms") govern your use of the Autopilot Systems website and any services we provide. By accessing our website or engaging our services, you agree to be bound by these Terms. If you do not agree, please do not use our website or services.
+                These Terms of Service ("Terms") govern your use of the Autopilot Growth website and any services we provide. By accessing our website or engaging our services, you agree to be bound by these Terms. If you do not agree, please do not use our website or services.
               </p>
             </div>
 
             <div>
               <h2 className="text-xl font-bold text-white mb-4">2. Our services</h2>
               <p className="text-white/60 text-sm leading-relaxed">
-                Autopilot Systems provides marketing automation services including, but not limited to, lead generation, lead revival, review generation, and reputation management. The specific scope, deliverables, and pricing of services will be agreed upon in writing (via a proposal, contract, or email confirmation) before any work begins.
+                Autopilot Growth provides marketing automation services including, but not limited to, lead generation, lead revival, review generation, and reputation management. The specific scope, deliverables, and pricing of services will be agreed upon in writing (via a proposal, contract, or email confirmation) before any work begins.
               </p>
             </div>
 
@@ -75,14 +75,14 @@ export default function TermsOfService() {
             <div>
               <h2 className="text-xl font-bold text-white mb-4">6. Intellectual property</h2>
               <p className="text-white/60 text-sm leading-relaxed">
-                All content on this website, including text, graphics, logos, and design elements, is the property of Autopilot Systems and is protected by copyright and other intellectual property laws. You may not reproduce, distribute, or use our content without prior written permission. Any materials we create as part of our services for you (such as ad copy, landing pages, or campaign content) become your property upon full payment.
+                All content on this website, including text, graphics, logos, and design elements, is the property of Autopilot Growth and is protected by copyright and other intellectual property laws. You may not reproduce, distribute, or use our content without prior written permission. Any materials we create as part of our services for you (such as ad copy, landing pages, or campaign content) become your property upon full payment.
               </p>
             </div>
 
             <div>
               <h2 className="text-xl font-bold text-white mb-4">7. Limitation of liability</h2>
               <p className="text-white/60 text-sm leading-relaxed">
-                While we strive to deliver the best possible results, marketing outcomes depend on many factors beyond our control. We do not guarantee specific results, including revenue figures, lead volumes, or review counts. To the fullest extent permitted by law, Autopilot Systems shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our services. Our total liability shall not exceed the total fees paid by you in the 12 months preceding the claim.
+                While we strive to deliver the best possible results, marketing outcomes depend on many factors beyond our control. We do not guarantee specific results, including revenue figures, lead volumes, or review counts. To the fullest extent permitted by law, Autopilot Growth shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our services. Our total liability shall not exceed the total fees paid by you in the 12 months preceding the claim.
               </p>
             </div>
 

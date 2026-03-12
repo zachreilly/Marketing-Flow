@@ -44,7 +44,7 @@ export function Navbar() {
               <Rocket className="w-6 h-6 text-white" />
             </div>
             <span className="font-display font-bold text-xl tracking-tight text-white">
-              Autopilot<span className="text-primary">Systems</span>
+              Autopilot<span className="text-primary">Growth</span>
             </span>
           </Link>
 
