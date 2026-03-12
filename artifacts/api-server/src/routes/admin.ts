@@ -6,7 +6,10 @@ import crypto from "crypto";
 
 const router = Router();
 
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "admin";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD;
+if (!ADMIN_PASSWORD) {
+  console.warn("WARNING: ADMIN_PASSWORD environment variable is not set. Admin login will be disabled.");
+}
 const tokens = new Set<string>();
 
 function requireAuth(req: Request, res: Response, next: NextFunction) {
@@ -20,6 +23,10 @@ function requireAuth(req: Request, res: Response, next: NextFunction) {
 
 router.post("/admin/login", (req: Request, res: Response) => {
   const { password } = req.body;
+  if (!ADMIN_PASSWORD) {
+    res.status(503).json({ error: "Admin login is not configured" });
+    return;
+  }
   if (password === ADMIN_PASSWORD) {
     const token = crypto.randomBytes(32).toString("hex");
     tokens.add(token);
