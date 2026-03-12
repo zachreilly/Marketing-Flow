@@ -26,7 +26,7 @@ const values = [
       </svg>
     ),
     title: "Speed & Scale",
-    description: "We build for the long game — infrastructure and algorithms that grow with you, from your first campaign to your thousandth.",
+    description: "We build for the long game — systems and strategies that grow with you, from your first campaign to your thousandth.",
   },
   {
     icon: (
@@ -35,40 +35,8 @@ const values = [
       </svg>
     ),
     title: "Radical Transparency",
-    description: "No black boxes. You'll always understand what our AI is doing and why, with full reporting at every level.",
+    description: "No black boxes. You'll always know exactly what we're doing and why, with clear reporting at every level.",
   },
-];
-
-const team = [
-  {
-    name: "Alex Morgan",
-    role: "CEO & Co-Founder",
-    bio: "Former VP of Growth at a Series C SaaS company. 10+ years in performance marketing.",
-    avatar: "/images/team-1.png",
-    initials: "AM",
-  },
-  {
-    name: "Jordan Lee",
-    role: "CTO & Co-Founder",
-    bio: "Machine learning engineer who built ad optimisation systems at scale. Ex-Google.",
-    avatar: "/images/team-2.png",
-    initials: "JL",
-  },
-  {
-    name: "Sam Rivera",
-    role: "Head of Client Success",
-    bio: "Dedicated to ensuring every client unlocks the full potential of the platform.",
-    avatar: "/images/team-3.png",
-    initials: "SR",
-  },
-];
-
-const milestones = [
-  { year: "2020", event: "Founded with a simple idea: marketing should run itself." },
-  { year: "2021", event: "Launched beta with 20 early-access clients. 100% retention." },
-  { year: "2022", event: "Raised seed funding. Expanded to social media and email automation." },
-  { year: "2023", event: "Crossed 300 clients and launched AI creative generation." },
-  { year: "2024", event: "Expanded globally. 500+ brands across 15 countries." },
 ];
 
 export default function About() {
@@ -105,26 +73,29 @@ export default function About() {
                 Levelling the playing field for every business
               </h2>
               <p className="text-white/55 leading-relaxed mb-5">
-                Enterprise marketing teams have always had an advantage: dedicated specialists, big budgets, and sophisticated tools. We built Autopilot Systems to give every business — regardless of size — access to that same level of marketing intelligence.
+                Enterprise marketing teams have always had an advantage — dedicated specialists, bigger budgets, and sophisticated tools. We built Autopilot Systems to give every business, regardless of size, access to that same level of marketing power.
               </p>
               <p className="text-white/55 leading-relaxed">
-                Our AI doesn't sleep, doesn't take holidays, and never stops learning. It works around the clock to find new audiences, optimise spend, and drive growth — so you can focus on what you do best.
+                Our systems work around the clock to grow your online presence, generate reviews, attract new leads, and build your reputation — so you can focus on what you do best: running your business.
               </p>
             </div>
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 rounded-3xl blur-3xl" />
-              <div className="relative rounded-3xl border border-white/8 bg-white/3 p-8">
-                <div className="space-y-4">
-                  {milestones.map((m, i) => (
-                    <div key={i} className="flex gap-5 items-start">
-                      <div className="text-blue-400 font-bold text-sm w-10 flex-shrink-0 pt-0.5">{m.year}</div>
-                      <div className="flex-1 flex items-start gap-3">
-                        <div className="w-2 h-2 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 mt-1.5 flex-shrink-0" />
-                        <p className="text-white/65 text-sm leading-relaxed">{m.event}</p>
-                      </div>
+              <div className="relative rounded-3xl border border-white/8 bg-white/3 p-8 space-y-5">
+                {[
+                  { icon: "🎯", title: "Results-Driven", desc: "Everything we do is tied to measurable outcomes — more leads, better reputation, stronger growth." },
+                  { icon: "⚡", title: "Always On", desc: "Our systems never sleep. Your marketing runs 24/7 without you lifting a finger." },
+                  { icon: "🤝", title: "Genuine Partnership", desc: "We treat every client's business as if it were our own — invested in your long-term success." },
+                  { icon: "🔒", title: "Trusted & Reliable", desc: "We build trust through transparency, consistency, and delivering on every promise we make." },
+                ].map((item, i) => (
+                  <div key={i} className="flex items-start gap-4">
+                    <div className="text-2xl flex-shrink-0">{item.icon}</div>
+                    <div>
+                      <div className="text-white font-semibold text-sm mb-0.5">{item.title}</div>
+                      <div className="text-white/55 text-sm leading-relaxed">{item.desc}</div>
                     </div>
-                  ))}
-                </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -159,52 +130,14 @@ export default function About() {
         </div>
       </section>
 
-      {/* Team */}
-      <section className="py-20 border-t border-white/8">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-14">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-medium mb-4">
-              The Team
-            </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-white">
-              The people behind the platform
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {team.map((member, i) => (
-              <div
-                key={i}
-                className="group p-7 rounded-2xl border border-white/8 bg-white/3 card-glow transition-all duration-300 hover:border-blue-500/20 text-center"
-              >
-                <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center text-white font-bold text-2xl mx-auto mb-5 shadow-lg shadow-blue-500/20 overflow-hidden">
-                  <img
-                    src={member.avatar}
-                    alt={member.name}
-                    className="w-full h-full object-cover"
-                    onError={(e) => {
-                      const target = e.target as HTMLImageElement;
-                      target.style.display = "none";
-                      target.parentElement!.textContent = member.initials;
-                    }}
-                  />
-                </div>
-                <h3 className="text-white font-bold text-lg mb-1">{member.name}</h3>
-                <div className="text-blue-400 text-sm font-medium mb-3">{member.role}</div>
-                <p className="text-white/50 text-sm leading-relaxed">{member.bio}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CTA */}
       <section className="py-20 border-t border-white/8">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to join 500+ growing brands?
+            Ready to grow your business?
           </h2>
           <p className="text-white/55 text-lg mb-8 max-w-lg mx-auto">
-            Start your free trial today and see what intelligent marketing automation can do for your business.
+            Get in touch today and let's put your marketing on autopilot.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
