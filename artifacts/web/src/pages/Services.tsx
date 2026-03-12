@@ -40,13 +40,13 @@ const services = [
   {
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
       </svg>
     ),
-    title: "CRM Integration",
-    tagline: "Your entire stack, unified",
-    description: "Seamlessly connect with HubSpot, Salesforce, Pipedrive, and 100+ other tools. Data flows automatically so your team always has the full picture.",
-    features: ["One-click integrations", "Two-way data sync", "Custom field mapping", "Workflow automations"],
+    title: "AutoPrompt",
+    tagline: "Automated reminders, fewer last-minute panics",
+    description: "Keep clients and prospects engaged with perfectly timed automated reminders. Reduce no-shows, follow up on quotes, and stay top of mind — all without lifting a finger.",
+    features: ["Automated appointment reminders", "Quote & proposal follow-ups", "Custom reminder sequences", "SMS & email delivery"],
     color: "orange",
   },
   {
