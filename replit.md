@@ -115,6 +115,15 @@ Multi-page marketing agency website. Frontend-only React + Vite SPA.
 
 Every package extends `tsconfig.base.json` which sets `composite: true`. The root `tsconfig.json` lists all packages as project references.
 
+## Deployment
+
+- Deployment target: `autoscale`
+- Build command: `pnpm build` (runs typecheck then builds all packages)
+- Post-build: `pnpm store prune`
+- Vite configs (web + mockup-sandbox) default PORT to 3000 and BASE_PATH to "/" during build mode so `vite build` works without those env vars
+- The web frontend builds to `artifacts/web/dist/public/`
+- The API server bundles to `artifacts/api-server/dist/index.cjs`
+
 ## Root Scripts
 
 - `pnpm run build` — runs `typecheck` first, then recursively runs `build` in all packages

@@ -15,6 +15,7 @@ export default function CookieBanner() {
       const timer = setTimeout(show, 1000);
       return () => clearTimeout(timer);
     }
+    return undefined;
   }, [show]);
 
   useEffect(() => {
