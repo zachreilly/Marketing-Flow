@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { COOKIE_REOPEN_EVENT } from "./CookieBanner";
 
 const footerLinks = {
   Company: [
@@ -14,9 +15,9 @@ const footerLinks = {
     { label: "Reputation Management", href: "/services" },
   ],
   Legal: [
-    { label: "Privacy Policy", href: "#" },
-    { label: "Terms of Service", href: "#" },
-    { label: "Cookie Policy", href: "#" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms of Service", href: "/terms" },
+    { label: "Cookie Policy", href: "/cookie-policy" },
   ],
 };
 
@@ -95,9 +96,17 @@ export default function Footer() {
           <p className="text-white/40 text-sm">
             © {new Date().getFullYear()} Autopilot Systems. All rights reserved.
           </p>
-          <p className="text-white/40 text-sm">
-            Built for ambitious marketers.
-          </p>
+          <div className="flex items-center gap-4">
+            <button
+              onClick={() => window.dispatchEvent(new Event(COOKIE_REOPEN_EVENT))}
+              className="text-white/40 text-sm hover:text-white/70 transition-colors cursor-pointer"
+            >
+              Cookie Settings
+            </button>
+            <p className="text-white/40 text-sm">
+              Built for ambitious marketers.
+            </p>
+          </div>
         </div>
       </div>
     </footer>

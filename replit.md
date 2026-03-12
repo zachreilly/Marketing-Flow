@@ -42,19 +42,26 @@ artifacts-monorepo/
 Multi-page marketing agency website. Frontend-only React + Vite SPA.
 
 **Pages:**
-- `/` — Home (hero, features, how it works, testimonials, CTA)
-- `/services` — Services grid (6 service cards with detail)
-- `/about` — Company story, values, team, timeline
+- `/` — Home (hero, features, how it works, CTA)
+- `/services` — Services grid (Lead Generation, Lead Reviver, Review Generation, Reputation Management)
+- `/about` — Company story, mission, values
 - `/contact` — Contact form, FAQs, contact info
+- `/privacy-policy` — Privacy Policy (UK GDPR compliant)
+- `/terms` — Terms of Service
+- `/cookie-policy` — Cookie Policy
 
 **Key files:**
-- `src/App.tsx` — Routing with wouter, wraps Navbar + Footer
+- `src/App.tsx` — Routing with wouter, wraps Navbar + Footer + CookieBanner
 - `src/components/Navbar.tsx` — Sticky navbar, mobile-responsive hamburger menu
-- `src/components/Footer.tsx` — Footer with links and social icons
+- `src/components/Footer.tsx` — Footer with links, social icons, and Cookie Settings button
+- `src/components/CookieBanner.tsx` — Cookie consent banner with accept/decline, localStorage persistence, reopenable via footer
 - `src/pages/Home.tsx` — Landing page
-- `src/pages/Services.tsx` — Services page
+- `src/pages/Services.tsx` — Services page (4 services in 2×2 grid)
 - `src/pages/About.tsx` — About page
 - `src/pages/Contact.tsx` — Contact page with working form
+- `src/pages/PrivacyPolicy.tsx` — Privacy Policy page
+- `src/pages/TermsOfService.tsx` — Terms of Service page
+- `src/pages/CookiePolicy.tsx` — Cookie Policy page
 - `src/index.css` — Dark navy theme CSS variables, custom animations
 
 **Design:**
