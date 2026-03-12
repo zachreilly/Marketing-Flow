@@ -57,27 +57,6 @@ const steps = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "Autopilot Systems tripled our qualified leads in 90 days. The AI just works — we barely had to lift a finger.",
-    author: "Sarah Chen",
-    title: "CMO, NovaTech Solutions",
-    avatar: "SC",
-  },
-  {
-    quote: "We cut our ad spend by 40% while increasing conversions. The ROI is unlike anything we've seen from a marketing tool.",
-    author: "James Williams",
-    title: "Founder, ScaleFast Agency",
-    avatar: "JW",
-  },
-  {
-    quote: "Finally, a platform that actually understands B2B marketing. Our pipeline has never been healthier.",
-    author: "Priya Mehta",
-    title: "Head of Growth, CloudBridge",
-    avatar: "PM",
-  },
-];
-
 const stats = [
   { value: "3.2×", label: "Average ROI" },
   { value: "500+", label: "Brands Served" },
@@ -221,49 +200,6 @@ export default function Home() {
                 </div>
                 <h3 className="text-white font-semibold text-xl mb-3">{step.title}</h3>
                 <p className="text-white/50 text-sm leading-relaxed">{step.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-24 lg:py-32 border-t border-white/8">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-medium mb-4">
-              Client Stories
-            </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              Results that speak for themselves
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {testimonials.map((testimonial, i) => (
-              <div
-                key={i}
-                className="p-6 rounded-2xl border border-white/8 bg-white/3 card-glow transition-all duration-300 hover:border-blue-500/20 flex flex-col"
-              >
-                <div className="flex mb-4">
-                  {[...Array(5)].map((_, si) => (
-                    <svg key={si} className="w-4 h-4 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                    </svg>
-                  ))}
-                </div>
-                <blockquote className="text-white/70 text-sm leading-relaxed mb-6 flex-1">
-                  "{testimonial.quote}"
-                </blockquote>
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center text-white text-xs font-bold">
-                    {testimonial.avatar}
-                  </div>
-                  <div>
-                    <div className="text-white text-sm font-semibold">{testimonial.author}</div>
-                    <div className="text-white/45 text-xs">{testimonial.title}</div>
-                  </div>
-                </div>
               </div>
             ))}
           </div>
