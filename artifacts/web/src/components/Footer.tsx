@@ -8,10 +8,10 @@ const footerLinks = {
     { label: "Contact", href: "/contact" },
   ],
   Services: [
-    { label: "Reputation Manager", href: "/services" },
-    { label: "Review Generation Auto Enroll", href: "/services" },
-    { label: "Email Marketing", href: "/services" },
     { label: "Lead Generation", href: "/services" },
+    { label: "Lead Reviver", href: "/services" },
+    { label: "Review Generation", href: "/services" },
+    { label: "Reputation Management", href: "/services" },
   ],
   Legal: [
     { label: "Privacy Policy", href: "#" },

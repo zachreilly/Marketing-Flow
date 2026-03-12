@@ -110,27 +110,36 @@ export default function Services() {
 
       {/* Services Grid */}
       <section className="py-20 lg:py-28">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {services.map((service, i) => {
               const colors = colorMap[service.color] || colorMap.blue;
               return (
                 <div
                   key={i}
-                  className={`group p-7 rounded-2xl border border-white/8 bg-white/3 card-glow transition-all duration-300 flex flex-col ${colors.border}`}
+                  className={`group relative p-8 rounded-3xl border border-white/8 bg-white/[0.03] card-glow transition-all duration-300 flex flex-col overflow-hidden ${colors.border}`}
                 >
-                  <div className={`w-14 h-14 rounded-xl bg-gradient-to-br border flex items-center justify-center mb-5 group-hover:scale-105 transition-transform ${colors.icon}`}>
-                    {service.icon}
+                  {/* subtle top accent line */}
+                  <div className={`absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-current to-transparent opacity-20 ${colors.icon.split(" ").find(c => c.startsWith("text-"))}`} />
+
+                  <div className="flex items-start gap-5 mb-6">
+                    <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br border flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform duration-300 ${colors.icon}`}>
+                      {service.icon}
+                    </div>
+                    <div>
+                      <h3 className="text-white font-bold text-2xl mb-1">{service.title}</h3>
+                      <div className={`inline-flex items-center px-2.5 py-0.5 rounded-full border text-xs font-medium ${colors.badge}`}>
+                        {service.tagline}
+                      </div>
+                    </div>
                   </div>
-                  <div className={`inline-flex self-start items-center px-2.5 py-1 rounded-full border text-xs font-medium mb-3 ${colors.badge}`}>
-                    {service.tagline}
-                  </div>
-                  <h3 className="text-white font-bold text-xl mb-3">{service.title}</h3>
-                  <p className="text-white/55 text-sm leading-relaxed mb-5 flex-1">{service.description}</p>
-                  <ul className="space-y-2">
+
+                  <p className="text-white/55 text-[0.95rem] leading-relaxed mb-6 flex-1">{service.description}</p>
+
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {service.features.map((feature, fi) => (
-                      <li key={fi} className="flex items-center gap-2.5 text-white/60 text-sm">
-                        <svg className="w-4 h-4 text-blue-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <li key={fi} className="flex items-center gap-2.5 text-white/65 text-sm">
+                        <svg className={`w-4 h-4 flex-shrink-0 ${colors.icon.split(" ").find(c => c.startsWith("text-"))}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                         </svg>
                         {feature}
