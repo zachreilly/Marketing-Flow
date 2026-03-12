@@ -105,7 +105,7 @@ export default function Footer() {
             </button>
             <Link
               href="/admin/login"
-              className="text-white/20 text-xs hover:text-white/40 transition-colors"
+              className="text-white/40 text-xs hover:text-white/70 transition-colors"
             >
               Admin
             </Link>
