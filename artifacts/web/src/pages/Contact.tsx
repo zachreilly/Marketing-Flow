@@ -16,8 +16,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Website",
-    value: "aspgrowth.ai",
-    href: "https://aspgrowth.ai",
+    value: "apsgrowth.ai",
+    href: "https://apsgrowth.ai",
   },
   {
     icon: (
