@@ -59,12 +59,14 @@ export default function Navbar() {
           </div>
 
           <div className="hidden md:flex items-center gap-3">
-            <Link
-              href="/contact"
+            <a
+              href="https://scale.apsgrowth.ai/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-5 py-2.5 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 text-white text-sm font-semibold hover:opacity-90 transition-all duration-200 shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 hover:-translate-y-0.5"
             >
               Get Started
-            </Link>
+            </a>
           </div>
 
           <button
@@ -101,12 +103,14 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
-            <Link
-              href="/contact"
+            <a
+              href="https://scale.apsgrowth.ai/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-2 px-5 py-3 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 text-white text-sm font-semibold text-center"
             >
               Get Started
-            </Link>
+            </a>
           </div>
         </div>
       )}
