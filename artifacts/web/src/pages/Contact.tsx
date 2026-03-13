@@ -1,7 +1,3 @@
-import { useState } from "react";
-
-const API_BASE = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + "/";
-
 const contactDetails = [
   {
     icon: (
@@ -20,8 +16,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Website",
-    value: "autopilotsystems.ai",
-    href: "https://autopilotsystems.ai",
+    value: "aspgrowth.ai",
+    href: "https://aspgrowth.ai",
   },
   {
     icon: (
@@ -44,51 +40,15 @@ const faqs = [
     q: "Do I need technical knowledge to use Autopilot Growth?",
     a: "Not at all. Our platform is designed to be used by marketers, not engineers. If you can run a Facebook ad, you can use Autopilot Growth.",
   },
-  {
-    q: "What's included in the free trial?",
-    a: "Full access to all features for 14 days. No credit card required. No limitations.",
-  },
-  {
-    q: "Which ad platforms do you support?",
-    a: "Google Ads, Meta (Facebook & Instagram), TikTok, LinkedIn, Twitter/X, Pinterest, and more.",
-  },
+];
+
+const steps = [
+  { number: "01", title: "Fill out the form", desc: "Share a few details about your business and goals." },
+  { number: "02", title: "We review your application", desc: "Our team assesses your business to ensure we're the right fit." },
+  { number: "03", title: "Get your growth plan", desc: "We'll reach out with a tailored strategy within 1 business day." },
 ];
 
 export default function Contact() {
-  const [form, setForm] = useState({ name: "", email: "", company: "", service: "", message: "" });
-  const [submitted, setSubmitted] = useState(false);
-  const [submitting, setSubmitting] = useState(false);
-  const [error, setError] = useState("");
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitting(true);
-    setError("");
-
-    try {
-      const res = await fetch(`${API_BASE}api/contact`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
-      });
-
-      if (!res.ok) {
-        throw new Error("Failed to send message");
-      }
-
-      setSubmitted(true);
-      setForm({ name: "", email: "", company: "", service: "", message: "" });
-    } catch {
-      setError("Something went wrong. Please try again or email us directly.");
-    } finally {
-      setSubmitting(false);
-    }
-  };
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
-    setForm({ ...form, [e.target.name]: e.target.value });
-  };
-
   return (
     <>
       <section className="relative pt-32 pb-20 overflow-hidden grid-bg">
@@ -110,118 +70,58 @@ export default function Contact() {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-12">
+
             <div className="lg:col-span-3">
-              <div className="rounded-2xl border border-white/8 bg-white/3 p-8">
-                {submitted ? (
-                  <div className="text-center py-12">
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500/20 to-cyan-500/10 border border-blue-500/20 flex items-center justify-center mx-auto mb-5">
-                      <svg className="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                    </div>
-                    <h3 className="text-white font-bold text-2xl mb-3">Message Received!</h3>
-                    <p className="text-white/55">
-                      Thank you for getting in touch. A member of our team will reach out within 1 business day.
-                    </p>
-                    <button
-                      className="mt-6 px-6 py-2.5 rounded-lg border border-white/15 text-white/80 text-sm font-medium hover:bg-white/5 hover:text-white transition-colors"
-                      onClick={() => setSubmitted(false)}
-                    >
-                      Send Another Message
-                    </button>
+              <div className="relative rounded-2xl border border-blue-500/25 bg-gradient-to-br from-blue-500/10 via-white/3 to-cyan-500/5 p-8 overflow-hidden">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl pointer-events-none -translate-y-1/2 translate-x-1/2" />
+                <div className="absolute bottom-0 left-0 w-48 h-48 bg-cyan-500/8 rounded-full blur-3xl pointer-events-none translate-y-1/2 -translate-x-1/2" />
+
+                <div className="relative">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-green-500/30 bg-green-500/10 text-green-400 text-xs font-medium mb-5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
+                    Now accepting new clients
                   </div>
-                ) : (
-                  <form onSubmit={handleSubmit} className="space-y-5">
-                    <div>
-                      <h2 className="text-white font-bold text-2xl mb-1">Send us a message</h2>
-                      <p className="text-white/50 text-sm mb-6">We'll get back to you within 1 business day.</p>
-                    </div>
-                    {error && (
-                      <div className="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-sm">
-                        {error}
+
+                  <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
+                    Apply to work with us
+                  </h2>
+                  <p className="text-white/55 text-sm leading-relaxed mb-8 max-w-md">
+                    We work with a select number of businesses each month to ensure every client gets the attention they deserve. Fill out our short application to see if we're the right fit.
+                  </p>
+
+                  <div className="space-y-4 mb-8">
+                    {steps.map((step) => (
+                      <div key={step.number} className="flex items-start gap-4">
+                        <div className="w-8 h-8 rounded-lg bg-blue-500/15 border border-blue-500/25 flex items-center justify-center flex-shrink-0">
+                          <span className="text-blue-400 text-xs font-bold">{step.number}</span>
+                        </div>
+                        <div>
+                          <div className="text-white text-sm font-semibold">{step.title}</div>
+                          <div className="text-white/45 text-xs mt-0.5">{step.desc}</div>
+                        </div>
                       </div>
-                    )}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-white/70 text-sm font-medium mb-1.5">Full Name *</label>
-                        <input
-                          type="text"
-                          name="name"
-                          required
-                          value={form.name}
-                          onChange={handleChange}
-                          placeholder="John Smith"
-                          className="w-full px-4 py-2.5 rounded-lg border border-white/12 bg-white/5 text-white placeholder-white/30 text-sm focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/30 transition-colors"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-white/70 text-sm font-medium mb-1.5">Email Address *</label>
-                        <input
-                          type="email"
-                          name="email"
-                          required
-                          value={form.email}
-                          onChange={handleChange}
-                          placeholder="john@company.com"
-                          className="w-full px-4 py-2.5 rounded-lg border border-white/12 bg-white/5 text-white placeholder-white/30 text-sm focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/30 transition-colors"
-                        />
-                      </div>
-                    </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-white/70 text-sm font-medium mb-1.5">Company Name</label>
-                        <input
-                          type="text"
-                          name="company"
-                          value={form.company}
-                          onChange={handleChange}
-                          placeholder="Acme Corp"
-                          className="w-full px-4 py-2.5 rounded-lg border border-white/12 bg-white/5 text-white placeholder-white/30 text-sm focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/30 transition-colors"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-white/70 text-sm font-medium mb-1.5">Service of Interest</label>
-                        <select
-                          name="service"
-                          value={form.service}
-                          onChange={handleChange}
-                          className="w-full px-4 py-2.5 rounded-lg border border-white/12 bg-[#080d1a] text-white/80 text-sm focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/30 transition-colors"
-                        >
-                          <option value="">Select a service...</option>
-                          <option>AI-Powered Advertising</option>
-                          <option>Social Media Automation</option>
-                          <option>Email Marketing</option>
-                          <option>Lead Generation</option>
-                          <option>CRM Integration</option>
-                          <option>Analytics & Reporting</option>
-                          <option>Full Package</option>
-                        </select>
-                      </div>
-                    </div>
-                    <div>
-                      <label className="block text-white/70 text-sm font-medium mb-1.5">Message *</label>
-                      <textarea
-                        name="message"
-                        required
-                        rows={5}
-                        value={form.message}
-                        onChange={handleChange}
-                        placeholder="Tell us about your business and what you're looking to achieve..."
-                        className="w-full px-4 py-2.5 rounded-lg border border-white/12 bg-white/5 text-white placeholder-white/30 text-sm focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/30 transition-colors resize-none"
-                      />
-                    </div>
-                    <button
-                      type="submit"
-                      disabled={submitting}
-                      className="w-full py-3 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold hover:opacity-90 transition-all shadow-lg shadow-blue-500/20 hover:-translate-y-0.5 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
-                    >
-                      {submitting ? "Sending..." : "Send Message"}
-                    </button>
-                    <p className="text-white/35 text-xs text-center">
-                      By submitting this form, you agree to our Privacy Policy.
-                    </p>
-                  </form>
-                )}
+                    ))}
+                  </div>
+
+                  <a
+                    href="https://scale.apsgrowth.ai/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center justify-center gap-3 w-full py-4 px-6 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold text-base hover:opacity-90 transition-all duration-200 shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5"
+                  >
+                    <svg className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Start Your Application
+                    <svg className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </a>
+
+                  <p className="text-white/30 text-xs text-center mt-3">
+                    Takes less than 2 minutes &middot; No commitment required
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -268,6 +168,7 @@ export default function Contact() {
                 </div>
               </div>
             </div>
+
           </div>
         </div>
       </section>
