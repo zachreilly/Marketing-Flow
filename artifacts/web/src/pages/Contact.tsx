@@ -6,8 +6,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Email",
-    value: "Autopilotsystems@outlook.com",
-    href: "mailto:Autopilotsystems@outlook.com",
+    value: "info@aspgrowth.ai",
+    href: "mailto:info@aspgrowth.ai",
   },
   {
     icon: (
